@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Mehnaaz Khanum - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark custom-navbar sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <i class="bi bi-code-slash me-2"></i>Mehnaaz Khanum
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About Me</a></li>
+            <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+            <li class="nav-item"><a class="nav-link" href="biodata.html">Bio-Data</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-md-4 text-center">
+            <img src="images/profile.svg" alt="Neutral Coding Icon" class="profile-frame">
+          </div>
+          <div class="col-md-8">
+            <span class="hero-badge"><i class="bi bi-mortarboard me-1"></i>5th Semester (3rd Year) | B.E. CSE</span>
+            <h1 class="hero-title">Mehnaaz Khanum</h1>
+            <p class="hero-role">Computer Science Engineering Student | Aspiring Full Stack Developer</p>
+            <p class="lead text-light mb-4">
+              Studying at PES Institute of Technology and Management, Shivamogga.
+              I aspire to build my career as a Full Stack Developer, combining frontend development
+              with stronger backend skills to create complete, user-friendly applications.
+            </p>
+            <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-md-start">
+              <a href="resume.html" class="btn btn-light text-primary fw-semibold px-4 py-2">
+                <i class="bi bi-file-earmark-text me-1"></i>View Resume
+              </a>
+              <a href="contact.html" class="btn btn-outline-light fw-semibold px-4 py-2">
+                <i class="bi bi-envelope me-1"></i>Contact Me
+              </a>
+              <a href="#career-objective" class="btn btn-info text-dark fw-semibold px-4 py-2">
+                <i class="bi bi-arrow-down-circle me-1"></i>Career Objective
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Objective & Page Links -->
+    <section id="career-objective" class="container my-5">
+      <div class="portfolio-card mb-4">
+        <h2 class="section-heading"><i class="bi bi-bullseye"></i>Career Objective</h2>
+        <p class="mb-0 text-secondary">
+          I am a Computer Science Engineering student aspiring to become a Full Stack Developer.
+          I enjoy building websites and applications that solve real-world problems. I aim to apply
+          my Python, Java and web development skills, strengthen my backend and AI knowledge, and
+          grow with a team that creates reliable, user-friendly products.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="portfolio-card h-100">
+            <h3 class="h5 fw-bold text-primary"><i class="bi bi-person-badge me-2"></i>About Me</h3>
+            <p class="text-secondary small">Education background, technical skills, and hobbies and interests.</p>
+            <a href="about.html" class="btn btn-sm btn-outline-primary">Open About Me</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="portfolio-card h-100">
+            <h3 class="h5 fw-bold text-primary"><i class="bi bi-file-earmark-person me-2"></i>Resume</h3>
+            <p class="text-secondary small">Education table, skills, projects, certifications, and activities.</p>
+            <a href="resume.html" class="btn btn-sm btn-outline-primary">Open Resume</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="portfolio-card h-100">
+            <h3 class="h5 fw-bold text-primary"><i class="bi bi-card-list me-2"></i>Bio-Data</h3>
+            <p class="text-secondary small">Personal bio-data details including date of birth and address.</p>
+            <a href="biodata.html" class="btn btn-sm btn-outline-primary">Open Bio-Data</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="portfolio-card h-100">
+            <h3 class="h5 fw-bold text-primary"><i class="bi bi-chat-dots me-2"></i>Contact</h3>
+            <p class="text-secondary small">Phone, Email, LinkedIn, GitHub links, and contact form.</p>
+            <a href="contact.html" class="btn btn-sm btn-outline-primary">Open Contact</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button id="backToTopBtn" title="Back to Top" aria-label="Back to Top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0 small">&copy; <span id="currentYear"></span> Mehnaaz Khanum</p>
+      <div class="small">
+        <a href="index.html" class="me-3">Home</a>
+        <a href="about.html" class="me-3">About Me</a>
+        <a href="resume.html" class="me-3">Resume</a>
+        <a href="biodata.html" class="me-3">Bio-Data</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
